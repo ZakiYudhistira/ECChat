@@ -80,7 +80,7 @@ docker compose up -d
 
 - **HTTPS Required**: Web Crypto API requires HTTPS in production (localhost exempt)
 - **Browser Support**: Modern browsers with Web Crypto API support
-- **Private Keys**: Never leave the browser, stored in memory only
+- **Private Keys**: Never leave the browser; kept in its local storage and cleared on logout
 
 ## 👨‍💻 Author
 
